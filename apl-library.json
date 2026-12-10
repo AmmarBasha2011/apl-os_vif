@@ -3,7 +3,7 @@
  "package": "os_vif",
  "version": "1.0.0",
  "title": "مكتبة os_vif للغة APL",
- "description": "مكتبة os_vif للغة APL. كلمات عربية للغة APL تلف حزمة os_vif.",
+ "description": "توصيل الواجهات الافتراضية وفصلها في OpenStack بأسماء عربية: الكائنات والاستثناءات.",
  "entry": "os_vif_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
